@@ -1,0 +1,15 @@
+{
+  "name": "digiplus-ai-service-desk",
+  "version": "1.0.0",
+  "description": "DigiPlus AI Service Desk — Local / No API Key Version using TF-IDF & Cosine Similarity",
+  "scripts": {
+    "install:all": "npm install && cd backend && npm install && cd ../frontend && npm install",
+    "dev:backend": "cd backend && npm run dev",
+    "dev:frontend": "cd frontend && npm run dev",
+    "dev": "concurrently \"npm run dev:backend\" \"npm run dev:frontend\"",
+    "start": "concurrently \"npm run dev:backend\" \"npm run dev:frontend\""
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}

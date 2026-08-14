@@ -1,0 +1,62 @@
+[
+  {
+    "id": "kb1",
+    "title": "VPN Connection & Authentication Troubleshooting",
+    "category": "Network",
+    "content": "Comprehensive troubleshooting steps for corporate VPN connectivity problems. When VPN disconnects frequently, fails authentication, or times out:\n1. Verify your internet connection is active and stable.\n2. Confirm Cisco AnyConnect or GlobalProtect client is updated to the latest corporate version.\n3. Check multi-factor authentication (MFA) push on your mobile authenticator app.\n4. Flush local DNS cache using 'ipconfig /flushdns' in terminal.\n5. Ensure local firewall or home router isn't blocking UDP ports 500 and 4500 (IPsec) or TCP port 443 (SSL VPN).\n6. Try switching to an alternate regional VPN gateway (e.g., US-East to US-West).\n7. Restart the VPN client service from Windows Services (services.msc)."
+  },
+  {
+    "id": "kb2",
+    "title": "Password Reset & Account Recovery Procedure",
+    "category": "Security",
+    "content": "Standard procedure for resetting corporate domain passwords, single sign-on (SSO), and self-service password recovery:\n1. Navigate to the company Self-Service Password Reset (SSPR) portal.\n2. Enter your corporate email address and complete the CAPTCHA verification.\n3. Complete the secondary authentication challenge via SMS code or Microsoft/Google Authenticator.\n4. Set a new password meeting policy requirements: at least 12 characters, including uppercase, lowercase, numbers, and special symbols.\n5. Ensure the new password does not match any of your previous 5 passwords.\n6. Allow up to 10 minutes for Active Directory password sync across all cloud applications."
+  },
+  {
+    "id": "kb3",
+    "title": "Active Directory Account Lockout Resolution",
+    "category": "Security",
+    "content": "Resolution guide for accounts locked due to consecutive failed logon attempts:\n1. Corporate security policy locks accounts after 5 invalid login attempts.\n2. Wait 15 minutes for the automatic lockout expiration window, or contact IT service desk for immediate unlock.\n3. Identify background devices caching old credentials: check mobile mail (Outlook/iOS Mail), mapped network drives, and saved browser passwords.\n4. Clear Windows Credential Manager stored passwords for enterprise services.\n5. Verify that no scheduled tasks or automated scripts are executing with stale service account credentials."
+  },
+  {
+    "id": "kb4",
+    "title": "Corporate Email & Microsoft Outlook Sync Issues",
+    "category": "Email",
+    "content": "Troubleshooting steps for email delivery failures, Outlook disconnected status, and mailbox sync errors:\n1. Verify Outlook status bar shows 'Connected to Microsoft Exchange'. If 'Disconnected' or 'Need Password', click to prompt re-authentication.\n2. Access Outlook on the Web (OWA) via browser to determine if the issue is client-side or tenant-wide.\n3. Check mailbox storage quota in Outlook Account Settings to ensure mailbox is not full.\n4. Start Outlook in Safe Mode by running 'outlook.exe /safe' to rule out faulty third-party COM add-ins.\n5. Rebuild local Outlook data cache by deleting or renaming the .OST file under %LOCALAPPDATA%\\Microsoft\\Outlook.\n6. Run the Microsoft Support and Recovery Assistant (SaRA) tool for automated mailbox diagnostics."
+  },
+  {
+    "id": "kb5",
+    "title": "Office WiFi & Wireless Network Connectivity",
+    "category": "Network",
+    "content": "Troubleshooting corporate and guest WiFi connection drops, IP address assignment failures, and certificate errors:\n1. Toggle Wi-Fi adapter off and on from system tray.\n2. Forget the 'Corp-Secure-WiFi' network and reconnect to trigger 802.1X certificate authentication.\n3. Renew DHCP lease: run 'ipconfig /release' followed by 'ipconfig /renew' in Command Prompt.\n4. Verify your device has the latest enterprise root CA security certificates installed.\n5. Check if your MAC address is compliant with Network Access Control (NAC) policies.\n6. Update the wireless network interface card (NIC) drivers through Device Manager."
+  },
+  {
+    "id": "kb6",
+    "title": "Network & Office Printer Setup & Print Spooler Fixes",
+    "category": "Hardware",
+    "content": "Guide for resolving network printer offline status, print queue jams, and driver conflicts:\n1. Check the physical printer status LCD: ensure it is powered on, paper tray is loaded, and no paper jam alert is active.\n2. Restart the Windows Print Spooler service: run 'net stop spooler' and 'net start spooler' in elevated command prompt.\n3. Clear stuck print jobs in queue from 'C:\\Windows\\System32\\spool\\PRINTERS'.\n4. Verify printer IP address by pinging the printer hostname or IP on the corporate subnet.\n5. Remove and re-add the printer via Windows Settings using the corporate Print Server path (\\\\printserver\\queue-name).\n6. Install the official PCL6 or PostScript universal print driver."
+  },
+  {
+    "id": "kb7",
+    "title": "Software Installation, Licensing & Permission Errors",
+    "category": "Software",
+    "content": "Resolving software installation blocks, missing administrator rights, and license activation failures:\n1. Use the Corporate Company Portal / Software Center for self-service pre-approved software installations.\n2. If elevated admin permissions are required, submit a temporary Just-In-Time (JIT) admin access request.\n3. Check available local disk space on drive C: ensuring at least 15 GB free.\n4. Verify enterprise software license keys or SSO seat allocation with the IT Asset Management team.\n5. Temporarily pause antivirus endpoint real-time scanner if it incorrectly flags the enterprise installer package.\n6. Check Windows Event Viewer under Application Logs for specific MSI error codes (e.g., Error 1603)."
+  },
+  {
+    "id": "kb8",
+    "title": "Database Connection Failures & Query Timeouts",
+    "category": "Database",
+    "content": "Diagnosing application database connection errors, pool exhaustion, and connection refused:\n1. Verify database server host and port accessibility using 'telnet db-host 5432' or 'nc -zv db-host 3306'.\n2. Inspect connection string format, database credentials, and SSL mode requirements (sslmode=require).\n3. Check PostgreSQL / MySQL / SQL Server service status on host server.\n4. Review database active connection count vs max_connections limit in database configuration.\n5. Verify database firewall security groups / subnet access lists permit inbound traffic from the application subnet.\n6. Inspect database server CPU, memory, and disk I/O metrics to identify resource saturation."
+  },
+  {
+    "id": "kb9",
+    "title": "Application Crash, Memory Leak & Performance Degradation",
+    "category": "Software",
+    "content": "Troubleshooting unexpected desktop and web application crashes, fatal exceptions, and high memory utilization:\n1. Check Windows Task Manager or Activity Monitor to identify runaway processes consuming >90% CPU or RAM.\n2. Inspect application crash dump files and stack traces located in %LOCALAPPDATA%\\CrashDumps or Event Viewer.\n3. Clear application local cache, temp files, and browser cookies.\n4. Ensure compatible runtime dependencies (.NET Runtime, Java JRE, Visual C++ Redistributable) are installed.\n5. Run Windows System File Checker ('sfc /scannow') to repair corrupt OS system binaries.\n6. Perform a clean reinstallation of the application after wiping leftover registry keys and AppData directories."
+  },
+  {
+    "id": "kb10",
+    "title": "General Network Connectivity & DNS Troubleshooting",
+    "category": "Network",
+    "content": "Systematic diagnostic steps for local network outages, DNS resolution failures, and packet loss:\n1. Test gateway connectivity by running 'ping -t 192.168.1.1' or your default gateway.\n2. Check DNS name resolution using 'nslookup google.com' and 'nslookup internal-service.local'.\n3. Switch DNS servers to secondary fallback (e.g., 1.1.1.1, 8.8.8.8, or corporate internal DNS IPs).\n4. Reset TCP/IP stack by executing 'netsh int ip reset' and 'netsh winsock reset', followed by a reboot.\n5. Check Ethernet cable physical connection or switch port status if on wired LAN.\n6. Check corporate status page or NOC dashboard for widespread ISP outages or switch maintenance."
+  }
+]

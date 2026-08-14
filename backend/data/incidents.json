@@ -1,0 +1,238 @@
+[
+  {
+    "id": "12",
+    "title": "No Oidea about this ticket",
+    "description": "dsfdsnfbdsjfh  sddhfghjdshj ,shdhfhjh",
+    "category": "Network",
+    "priority": "Medium",
+    "status": "Open",
+    "resolution": "",
+    "aiAnalysis": {
+      "summary": "Incident regarding \"No Oidea about this ticket\". TF-IDF text similarity matched 0 relevant knowledge base article(s) with 0% peak relevance.",
+      "suggestedCategory": "Network",
+      "suggestedPriority": "Low",
+      "probableCause": "No direct knowledge base match found. Standard diagnostic triage recommended.",
+      "suggestedSteps": [
+        "Gather detailed diagnostic logs, OS error codes, and screenshots from the user.",
+        "Verify network connectivity and user account status in directory services.",
+        "Escalate to Tier 2 specialist for custom triage."
+      ],
+      "relevantArticles": [],
+      "similarIncidents": [],
+      "analyzedAt": "2026-08-14T07:57:02.938Z"
+    },
+    "createdAt": "2026-08-14T07:56:59.259Z",
+    "updatedAt": "2026-08-14T07:57:02.941Z"
+  },
+  {
+    "id": "11",
+    "title": "Network Issue",
+    "description": "Cant connect to the internet",
+    "category": "Network",
+    "priority": "Low",
+    "status": "Open",
+    "resolution": "",
+    "aiAnalysis": {
+      "summary": "Incident regarding \"Network Issue\". TF-IDF text similarity matched 3 relevant knowledge base article(s) with 10% peak relevance.",
+      "suggestedCategory": "Network",
+      "suggestedPriority": "Low",
+      "probableCause": "Matched with 'Office WiFi & Wireless Network Connectivity' (10% relevance). Root cause points toward network configuration, service gateway availability, or authentication state.",
+      "suggestedSteps": [
+        "Toggle Wi-Fi adapter off and on from system tray.",
+        "Forget the 'Corp-Secure-WiFi' network and reconnect to trigger 802.1X certificate authentication.",
+        "Renew DHCP lease: run 'ipconfig /release' followed by 'ipconfig /renew' in Command Prompt.",
+        "Verify your device has the latest enterprise root CA security certificates installed.",
+        "Check if your MAC address is compliant with Network Access Control (NAC) policies.",
+        "Update the wireless network interface card (NIC) drivers through Device Manager."
+      ],
+      "relevantArticles": [
+        {
+          "id": "kb5",
+          "title": "Office WiFi & Wireless Network Connectivity",
+          "category": "Network",
+          "similarity": 0.102
+        },
+        {
+          "id": "kb10",
+          "title": "General Network Connectivity & DNS Troubleshooting",
+          "category": "Network",
+          "similarity": 0.0646
+        },
+        {
+          "id": "kb8",
+          "title": "Database Connection Failures & Query Timeouts",
+          "category": "Database",
+          "similarity": 0.0505
+        }
+      ],
+      "similarIncidents": [],
+      "analyzedAt": "2026-08-14T07:53:37.913Z"
+    },
+    "createdAt": "2026-08-14T07:53:32.911Z",
+    "updatedAt": "2026-08-14T07:53:37.917Z"
+  },
+  {
+    "id": "1",
+    "title": "VPN connection failing intermittently for remote workers",
+    "description": "The company VPN disconnects whenever I try to connect from home. Multiple remote employees in the marketing team are reporting connection timeouts on Cisco AnyConnect.",
+    "category": "Network",
+    "priority": "High",
+    "status": "Open",
+    "resolution": "",
+    "aiAnalysis": null,
+    "createdAt": "2026-08-14T08:00:00.000Z",
+    "updatedAt": "2026-08-14T08:00:00.000Z"
+  },
+  {
+    "id": "2",
+    "title": "Account locked after multiple password attempts",
+    "description": "User John Doe entered incorrect password 5 times on the login portal. Account is now locked and user cannot access corporate email or payroll system.",
+    "category": "Security",
+    "priority": "Medium",
+    "status": "In Progress",
+    "resolution": "",
+    "aiAnalysis": {
+      "summary": "Incident regarding \"Account locked after multiple password attempts\". TF-IDF text similarity matched 3 relevant knowledge base article(s) with 20% peak relevance.",
+      "suggestedCategory": "Security",
+      "suggestedPriority": "High",
+      "probableCause": "Matched with 'Active Directory Account Lockout Resolution' (20% relevance). Root cause points toward security configuration, service gateway availability, or authentication state.",
+      "suggestedSteps": [
+        "Corporate security policy locks accounts after 5 invalid login attempts.",
+        "Wait 15 minutes for the automatic lockout expiration window, or contact IT service desk for immediate unlock.",
+        "Identify background devices caching old credentials: check mobile mail (Outlook/iOS Mail), mapped network drives, and saved browser passwords.",
+        "Clear Windows Credential Manager stored passwords for enterprise services.",
+        "Verify that no scheduled tasks or automated scripts are executing with stale service account credentials."
+      ],
+      "relevantArticles": [
+        {
+          "id": "kb3",
+          "title": "Active Directory Account Lockout Resolution",
+          "category": "Security",
+          "similarity": 0.2029
+        },
+        {
+          "id": "kb2",
+          "title": "Password Reset & Account Recovery Procedure",
+          "category": "Security",
+          "similarity": 0.1782
+        },
+        {
+          "id": "kb4",
+          "title": "Corporate Email & Microsoft Outlook Sync Issues",
+          "category": "Email",
+          "similarity": 0.0547
+        }
+      ],
+      "similarIncidents": [
+        {
+          "id": "9",
+          "title": "Domain password expired and cannot access SSPR portal",
+          "category": "Security",
+          "priority": "Medium",
+          "status": "Resolved",
+          "resolution": "Verified employee identity via secondary phone call, triggered temporary one-time password bypass in Active Directory and assisted with SSPR reset.",
+          "similarity": 0.1578
+        }
+      ],
+      "analyzedAt": "2026-08-14T07:56:04.005Z"
+    },
+    "createdAt": "2026-08-14T08:30:00.000Z",
+    "updatedAt": "2026-08-14T07:56:04.007Z"
+  },
+  {
+    "id": "3",
+    "title": "Outlook disconnected and unable to receive emails",
+    "description": "Microsoft Outlook desktop app shows 'Disconnected' in the bottom right corner. Webmail works fine but desktop client refuses to sync incoming messages.",
+    "category": "Email",
+    "priority": "Medium",
+    "status": "Open",
+    "resolution": "",
+    "aiAnalysis": null,
+    "createdAt": "2026-08-14T09:15:00.000Z",
+    "updatedAt": "2026-08-14T09:15:00.000Z"
+  },
+  {
+    "id": "4",
+    "title": "Production PostgreSQL database connection pool exhausted",
+    "description": "Critical error in backend API services. Database connection timeout and max connections reached on port 5432. All user transactions are failing. Complete outage on payment gateway.",
+    "category": "Database",
+    "priority": "High",
+    "status": "In Progress",
+    "resolution": "",
+    "aiAnalysis": null,
+    "createdAt": "2026-08-14T09:40:00.000Z",
+    "updatedAt": "2026-08-14T09:50:00.000Z"
+  },
+  {
+    "id": "5",
+    "title": "Finance department network printer offline",
+    "description": "The HP LaserJet printer on the 4th floor finance department shows offline status. Print queue has 18 documents stuck and spooler seems frozen.",
+    "category": "Hardware",
+    "priority": "Low",
+    "status": "Resolved",
+    "resolution": "Restarted Windows Print Spooler service on print server and cleared corrupted document in queue folder.",
+    "aiAnalysis": null,
+    "createdAt": "2026-08-13T14:20:00.000Z",
+    "updatedAt": "2026-08-13T15:30:00.000Z"
+  },
+  {
+    "id": "6",
+    "title": "Unable to install Docker Desktop due to admin permission error",
+    "description": "Developer attempting to install Docker Desktop on company laptop. Installation aborted with error 1603 and prompt for domain administrator credentials.",
+    "category": "Software",
+    "priority": "Low",
+    "status": "Open",
+    "resolution": "",
+    "aiAnalysis": null,
+    "createdAt": "2026-08-14T10:05:00.000Z",
+    "updatedAt": "2026-08-14T10:05:00.000Z"
+  },
+  {
+    "id": "7",
+    "title": "Corporate Wi-Fi authentication certificate expired",
+    "description": "Employees in Building B cannot connect to Corp-Secure-WiFi. Error message indicates 802.1X certificate validation failure or expired radius server certificate.",
+    "category": "Network",
+    "priority": "High",
+    "status": "Open",
+    "resolution": "",
+    "aiAnalysis": null,
+    "createdAt": "2026-08-14T10:20:00.000Z",
+    "updatedAt": "2026-08-14T10:20:00.000Z"
+  },
+  {
+    "id": "8",
+    "title": "ERP Client crashing on startup with memory fault",
+    "description": "Enterprise Resource Planning desktop app crashes with fatal unhandled exception immediately upon launch. Event log shows memory fault in module core_engine.dll.",
+    "category": "Software",
+    "priority": "Medium",
+    "status": "Open",
+    "resolution": "",
+    "aiAnalysis": null,
+    "createdAt": "2026-08-14T10:45:00.000Z",
+    "updatedAt": "2026-08-14T10:45:00.000Z"
+  },
+  {
+    "id": "9",
+    "title": "Domain password expired and cannot access SSPR portal",
+    "description": "Employee password expired over the weekend. Unable to sign in to Windows workstation or self-service password reset portal from home.",
+    "category": "Security",
+    "priority": "Medium",
+    "status": "Resolved",
+    "resolution": "Verified employee identity via secondary phone call, triggered temporary one-time password bypass in Active Directory and assisted with SSPR reset.",
+    "aiAnalysis": null,
+    "createdAt": "2026-08-13T09:00:00.000Z",
+    "updatedAt": "2026-08-13T09:35:00.000Z"
+  },
+  {
+    "id": "10",
+    "title": "Internal DNS failure preventing resolution of intranet services",
+    "description": "DNS resolution failing across office subnet for internal domain names (*.corp.local). Cannot access HR portal, internal wiki, or Jira.",
+    "category": "Network",
+    "priority": "High",
+    "status": "Resolved",
+    "resolution": "Primary internal DNS server service restarted after memory spike. Added secondary fallback DNS IP to DHCP option 6 pool.",
+    "aiAnalysis": null,
+    "createdAt": "2026-08-12T11:00:00.000Z",
+    "updatedAt": "2026-08-12T12:15:00.000Z"
+  }
+]

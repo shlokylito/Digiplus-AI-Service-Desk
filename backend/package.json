@@ -1,0 +1,14 @@
+{
+  "name": "digiplus-service-desk-backend",
+  "version": "1.0.0",
+  "description": "Backend for DigiPlus AI Service Desk with local JSON DB and TF-IDF NLP recommendation engine",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.19.2"
+  }
+}
